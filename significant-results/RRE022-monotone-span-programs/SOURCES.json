@@ -1,0 +1,35 @@
+{
+  "title": "Polynomial Monotone Span Programs That Require Near-Square-Root Monotone Circuit Exponents",
+  "paper_id": "RRE022",
+  "author": "Ying Xie",
+  "affiliation": "Kennesaw State University",
+  "subject": "Computational complexity",
+  "zenodo_record": "https://zenodo.org/records/25224353",
+  "doi": "10.5281/zenodo.25224353",
+  "publication_year": 2026,
+  "publication_date": "2026-12-15",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "files": [
+    {
+      "file": "paper.pdf",
+      "role": "Original Zenodo preprint",
+      "sha256": "5a9894015d7aff3e180996c42b9cee8a0e18d71c307cdbd05e36cfa4bb56c88e",
+      "bytes": 206433,
+      "source_package_path": "monotone_span_programs.pdf",
+      "pages": 19
+    },
+    {
+      "file": "reasoning-routes.png",
+      "role": "Figure 2 rendered from page 17 of paper.pdf, cropped to the diagram with the caption omitted.",
+      "sha256": "48b8c73ffec8d2dadb80ea575aeec21f05cbee9aacae3629d92b151d10ebaa45",
+      "bytes": 97116,
+      "source_package_path": "paper.pdf#page=17",
+      "size": [
+        1386,
+        735
+      ]
+    }
+  ],
+  "verification_scope": "The PDF matches the Zenodo checksum. The summary follows Theorems 2 and 4, and the diagram reproduces Figure 2. The paper awaits independent human verification."
+}

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added RRE022, *Polynomial Monotone Span Programs That Require Near-Square-Root Monotone Circuit Exponents*, with the [Zenodo preprint](https://zenodo.org/records/25224353), PDF, Figure 2 and source metadata. Placed it second, between SR-012 and SR-013, for the near-square-root monotone circuit exponent and its extension to circuits with limited negations.
+
 - Reordered the significant RRE results by assessed mathematical significance: SR-012, SR-013, QMI-002, SR-008, SR-010, QMI-003, SR-011, SR-009. Added QMI-002, *Unbounded Additive Gains and Uniform Lifetime Bounds for Controlled Qubit Memories*, with its Zenodo paper link (24212310), scope summary, r6 reasoning-route GIF, and source metadata.
 
 - Added QMI-003, *Exact Robustness Frontiers and Fidelity Limits for Qubit Memories*, as the first significant RRE result, with its Zenodo paper link (24149093), scope summary, updated reasoning-route GIF and source metadata.

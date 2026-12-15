@@ -54,6 +54,18 @@ An RRE investigation determines the exact complete equal-reference Umegaki relat
 
 The animation follows Kraus cancellation and the trace-zero kernel construction into the exact coefficient theorem, then the radius, product law, strict-contraction criterion, and finite-accuracy bounds. Its information-retention branches distinguish the positive construction, the binary obstruction, the stopped perturbation route, and the remaining open classification. The three views separate mathematical progression, proof dependencies, and provenance.
 
+### Polynomial Monotone Span Programs That Require Near-Square-Root Monotone Circuit Exponents
+
+**Ying Xie.** Preprint, 2026. **Computational complexity.** **RRE022.**
+
+How large must a monotone circuit be to compute a function with a fast parallel algorithm? This preprint gives a monotone language in logspace-uniform $\mathrm{NC}^2$ with polynomial-size monotone span programs over $\mathbb{F}_2$. For all sufficiently large input lengths $n$, the paper gives a lower bound of $2^{\Omega(\sqrt{n}/(\log n\,\sqrt{\log\log n}))}$ gates for monotone circuits of unrestricted depth. A separate language satisfies the same bound with $x=n/2^v$ in place of $n$ for circuits with at most $v$ NOT gates, whenever $x$ is sufficiently large. The results leave unrestricted Boolean circuit complexity open and await independent human verification.
+
+[Read the paper on Zenodo](https://zenodo.org/records/25224353) · [PDF](significant-results/RRE022-monotone-span-programs/paper.pdf) · [Source metadata](significant-results/RRE022-monotone-span-programs/SOURCES.json)
+
+![Figure 2 shows how fragment sampling, the algebraic construction and moment estimates yield the monotone circuit lower bound.](significant-results/RRE022-monotone-span-programs/reasoning-routes.png)
+
+Figure 2 from the [preprint](significant-results/RRE022-monotone-span-programs/paper.pdf#page=17) shows the key contradiction. A small monotone circuit that accepts every planted input must also accept random noise with probability greater than three quarters. The encoding makes that probability tend to zero for a correct circuit. The diagram and paper are by Ying Xie, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ### Exact Information Contraction and Nonvanishing Divergence for Finite Quantum Channels
 
 **Ying Xie.** Preprint, 2026. **Quantum information theory.**
