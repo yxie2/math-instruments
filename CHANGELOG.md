@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added RRE022 checkpoint 457, *The Wire Complexity of Approximating Parity with Constant-Depth Threshold Circuits*, with the [Zenodo preprint](https://zenodo.org/records/25245220), PDF, Figure 1 and source metadata. Ranked it third, after the monotone span program paper and before SR-013, for matching the wire exponent for parity approximation at every fixed depth of at least two.
+
 - Added RRE022, *Polynomial Monotone Span Programs That Require Near-Square-Root Monotone Circuit Exponents*, with the [Zenodo preprint](https://zenodo.org/records/25224353), PDF, Figure 2 and source metadata. Placed it second, between SR-012 and SR-013, for the near-square-root monotone circuit exponent and its extension to circuits with limited negations.
 
 - Reordered the significant RRE results by assessed mathematical significance: SR-012, SR-013, QMI-002, SR-008, SR-010, QMI-003, SR-011, SR-009. Added QMI-002, *Unbounded Additive Gains and Uniform Lifetime Bounds for Controlled Qubit Memories*, with its Zenodo paper link (24212310), scope summary, r6 reasoning-route GIF, and source metadata.

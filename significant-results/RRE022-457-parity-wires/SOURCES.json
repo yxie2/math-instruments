@@ -1,0 +1,35 @@
+{
+  "title": "The Wire Complexity of Approximating Parity with Constant-Depth Threshold Circuits",
+  "paper_id": "RRE022-457",
+  "author": "Ying Xie",
+  "affiliation": "Kennesaw State University",
+  "subject": "Computational complexity",
+  "zenodo_record": "https://zenodo.org/records/25245220",
+  "doi": "10.5281/zenodo.25245220",
+  "publication_year": 2026,
+  "publication_date": "2026-12-15",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "files": [
+    {
+      "file": "paper.pdf",
+      "role": "Original Zenodo preprint",
+      "sha256": "f2c245d864f82dda28e2a70ffffc8853f4077be88c31dc25b7d6dc6a38eec6f6",
+      "bytes": 180248,
+      "source_package_path": "parity_wires.pdf",
+      "pages": 16
+    },
+    {
+      "file": "reasoning-routes.png",
+      "role": "Figure 1 rendered from page 14 of paper.pdf, cropped to the diagram with the caption omitted.",
+      "sha256": "c7119b83418b1b17fd3bb8e30a2c4b772a8712a0ffb9ec606dbb0b5521c5bfd1",
+      "bytes": 91072,
+      "source_package_path": "paper.pdf#page=14",
+      "size": [
+        1380,
+        582
+      ]
+    }
+  ],
+  "verification_scope": "The PDF matches the Zenodo file size and checksum. The summary follows Theorems 1 and 2 and Proposition 8. The diagram reproduces Figure 1. The paper awaits independent human verification."
+}

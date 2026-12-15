@@ -66,6 +66,18 @@ How large must a monotone circuit be to compute a function with a fast parallel 
 
 Figure 2 from the [preprint](significant-results/RRE022-monotone-span-programs/paper.pdf#page=17) shows the key contradiction. A small monotone circuit that accepts every planted input must also accept random noise with probability greater than three quarters. The encoding makes that probability tend to zero for a correct circuit. The diagram and paper are by Ying Xie, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+### The Wire Complexity of Approximating Parity with Constant-Depth Threshold Circuits
+
+**Ying Xie.** Preprint, 2026. **Computational complexity.** **RRE022, checkpoint 457.**
+
+How many wires does a threshold circuit need to approximate parity? For every fixed depth $d\ge 2$ and fixed error $0<\varepsilon<1/2$ on uniform inputs, the paper determines the wire count up to logarithmic factors. The lower bound allows arbitrary real weights and unrestricted fan-out. A construction using block parities matches the power of $n$ at every fixed depth. The first four exponents, for depths two through five, are $3/2$, $7/6$, $17/16$ and $41/40$. At depth two the bounds match up to constant factors. The construction allows errors, so its upper bound does not apply to exact parity. Independent human verification remains outstanding.
+
+[Read the paper on Zenodo](https://zenodo.org/records/25245220) · [PDF](significant-results/RRE022-457-parity-wires/paper.pdf) · [Source metadata](significant-results/RRE022-457-parity-wires/SOURCES.json)
+
+![Figure 1 traces the average sensitivity lower bound and the block parity construction to the same wire exponent.](significant-results/RRE022-457-parity-wires/reasoning-routes.png)
+
+In Figure 1, the lower bound counts every use of a surviving literal while charging each shared input only once when it is exposed. The construction pays for each comparison every time a later gate reads it. Balancing these costs gives the same recurrence in both arguments. The diagram and [paper](significant-results/RRE022-457-parity-wires/paper.pdf#page=14) are by Ying Xie, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ### Exact Information Contraction and Nonvanishing Divergence for Finite Quantum Channels
 
 **Ying Xie.** Preprint, 2026. **Quantum information theory.**
